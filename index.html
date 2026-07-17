@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Frontend - Developer Portfolio</title>
+<link rel="stylesheet" href="images (1).jfif">
+<meta name="description" content="Ali Raza is a frontend developer specializing in responsive websites built with HTML5, CSS3, Bootstrap 5 and JavaScript.">
+<meta name="keywords" content="frontend developer, portfolio, web developer, javascript, bootstrap">
+<meta property="og:title" content="Ali Raza — Frontend Developer Portfolio">
+<meta property="og:description" content="Frontend developer building fast, responsive, accessible websites.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23111827%22/><text x=%2250%25%22 y=%2264%25%22 font-size=%2250%22 fill=%22%2306B6D4%22 text-anchor=%22middle%22 font-family=%22monospace%22 font-weight=%22700%22>&lt;/&gt;</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader">
+  <div class="loader__mark">&lt;<span class="br">Imran</span><span class="dot"></span>Chaudhry/&gt;</div>
+  <div class="loader__bar"><i></i></div>
+</div>
+
+<div class="load-bar"><div class="load-bar__fill"></div></div>
+
+<header class="navbar">
+  <div class="container">
+    <a href="#home" class="logo">&lt;<span class="br">Imran</span><span class="dot">.</span>Chaudhry/&gt;</a>
+    <nav class="nav-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#portfolio">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#resume">Resume</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn mode-toggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+      <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
+      <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-overlay"></div>
+<div class="mobile-drawer">
+  <button class="drawer-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#portfolio">Projects</a>
+  <a href="#services">Services</a>
+  <a href="#resume">Resume</a>
+  <a href="#blog">Blog</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="home">
+  <div class="container">
+    <div>
+      <div class="hero__greeting" data-aos="fade-up">Hi, my name is</div>
+      <h1 class="hero__title" data-aos="fade-up" data-aos-delay="1">Imran Chaudhry <br>I build things<br>for the <span class="role">web</span>.</h1>
+      <div class="hero__typed" data-aos="fade-up" data-aos-delay="2"><span id="typedText"></span><span class="cursor"></span></div>
+      <p class="hero__desc" data-aos="fade-up" data-aos-delay="3">I design and build fast, responsive websites with clean code — from landing pages to full multi-page projects, using HTML, CSS, Bootstrap and JavaScript.</p>
+      <div class="hero__cta" data-aos="fade-up" data-aos-delay="4">
+        <a href="Imran CV.pdf" download class="btn btn-primary">Download CV <i class="fa-solid fa-download"></i></a>
+        <a href="#contact" class="btn btn-outline">Hire Me</a>
+      </div>
+      <div class="hero__social" data-aos="fade-up" data-aos-delay="4">
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="terminal" data-aos="fade-left" data-aos-delay="1">
+      <div class="terminal__bar">
+        <span class="terminal__dot red"></span><span class="terminal__dot yellow"></span><span class="terminal__dot green"></span>
+        <span class="terminal__title">developer.js</span>
+      </div>
+      <div class="terminal__body">
+        <div><span class="ln">1</span><span class="kw">const</span> <span class="prop">developer</span> = {</div>
+        <div><span class="ln">2</span>&nbsp;&nbsp;name: <span class="str">'M.Imran'</span>,</div>
+        <div><span class="ln">3</span>&nbsp;&nbsp;role: <span class="str">'Frontend Developer'</span>,</div>
+        <div><span class="ln">4</span>&nbsp;&nbsp;stack: [<span class="str">'HTML'</span>, <span class="str">'CSS'</span>, <span class="str">'JS'</span>],</div>
+        <div><span class="ln">5</span>&nbsp;&nbsp;<span class="fn">hireable</span>: <span class="kw">true</span>,</div>
+        <div><span class="ln">6</span>&nbsp;&nbsp;<span class="com">// always learning</span></div>
+        <div><span class="ln">7</span>};</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about">
+  <div class="container about">
+    <div class="about__media" data-aos="fade-right">
+      <div class="frame"><img src="IMG_20231125_121846_505~2.jpg" alt="Imran Chaudhry, frontend developer"></div>
+      <div class="about__badge"><div class="num">3+</div><div class="label">Years<br>Coding</div></div>
+    </div>
+    <div data-aos="fade-left">
+      <div class="eyebrow">About_us </div>
+      <h2 class="section-title">My Projects</h2>
+      <p class="section-sub">I'm a frontend developer focused on responsive, accessible websites. I started with static HTML pages and now build full multi-section sites with Bootstrap and vanilla JavaScript — always aiming for clean code and pixel-accurate design.</p>
+      <div class="about-grid">
+        <div class="about-block">
+          <h4>Personal Inno</h4>
+          <div class="row"><span>Location</span><span>Dera Ismail Khan, Pakistan</span></div>
+          <div class="row"><span>Email</span><span>muhammadimran1056955@gmail.com</span></div>
+          <div class="row"><span>Availability</span><span>Open to freelance</span></div>
+          <div class="row"><span>Goal</span><span>Full-stack in 2027 inshallah</span></div>
+        </div>
+        <div class="about-block">
+          <h4>Timeline</h4>
+          <ul class="timeline-mini">
+            <li><b>Frontend Developer</b><span>Freelance — 2024–Present</span></li>
+            <li><b>Web Dev Bootcamp</b><span>Certification — 2023</span></li>
+            <li><b>BS Computer Science</b><span>2021–2025</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section id="skills" style="background:var(--c-panel);">
+  <div class="container">
+    <div class="section-head center" data-aos="fade-up">
+      <div class="eyebrow" style="justify-content:center;">skills.json</div>
+      <h2 class="section-title">Tools I Work With</h2>
+      <p class="section-sub">Core technologies I use daily to plan, build and ship websites.</p>
+    </div>
+    <div class="skills-grid" data-aos="fade-up">
+      <div class="skill-bar"><div class="skill-bar__head"><span>HTML5</span><span>95%</span></div><div class="skill-bar__track"><div class="skill-bar__fill" data-level="95"></div></div></div>
+      <div class="skill-bar"><div class="skill-bar__head"><span>CSS3</span><span>90%</span></div><div class="skill-bar__track"><div class="skill-bar__fill" data-level="90"></div></div></div>
+      <div class="skill-bar"><div class="skill-bar__head"><span>Bootstrap 5</span><span>88%</span></div><div class="skill-bar__track"><div class="skill-bar__fill" data-level="88"></div></div></div>
+      <div class="skill-bar"><div class="skill-bar__head"><span>JavaScript</span><span>80%</span></div><div class="skill-bar__track"><div class="skill-bar__fill" data-level="80"></div></div></div>
+      <div class="skill-bar"><div class="skill-bar__head"><span>Git &amp; GitHub</span><span>85%</span></div><div class="skill-bar__track"><div class="skill-bar__fill" data-level="85"></div></div></div>
+      <div class="skill-bar"><div class="skill-bar__head"><span>Odoo <em style="font-style:normal;color:var(--c-slate);font-size:12px;">(learning)</em></span><span>30%</span></div><div class="skill-bar__track"><div class="skill-bar__fill" data-level="30"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PORTFOLIO / PROJECTS ===================== -->
+<section id="portfolio">
+  <div class="container">
+    <div class="section-head center" data-aos="fade-up">
+      <div class="eyebrow" style="justify-content:center;">projects/</div>
+      <h2 class="section-title">Selected Work</h2>
+      <p class="section-sub">A mix of client-style builds and practice projects — filter by category below.</p>
+    </div>
+    <div class="filter-bar" data-aos="fade-up">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="business">Business</button>
+      <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+      <button class="filter-btn" data-filter="landing">Landing Page</button>
+      <button class="filter-btn" data-filter="dashboard">Dashboard</button>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card" data-category="business" data-aos="fade-up">
+        <div class="project-card__img"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=600&auto=format&fit=crop" alt="Gym website project"></div>
+        <div class="project-card__body">
+          <div class="project-card__tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <h3>IronCore Gym</h3>
+          <p>Full responsive gym website with BMI calculator and membership plans.</p>
+          <div class="project-card__links"><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a><a href="#"><i class="fa-brands fa-github"></i> Code</a></div>
+        </div>
+      </div>
+      <div class="project-card" data-category="ecommerce" data-aos="fade-up" data-aos-delay="1">
+        <div class="project-card__img"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=600&auto=format&fit=crop" alt="E-commerce website project"></div>
+        <div class="project-card__body">
+          <div class="project-card__tags"><span>Bootstrap</span><span>JS</span></div>
+          <h3>ShopEase Store</h3>
+          <p>Product catalog with cart logic and filterable categories.</p>
+          <div class="project-card__links"><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a><a href="#"><i class="fa-brands fa-github"></i> Code</a></div>
+        </div>
+      </div>
+      <div class="project-card" data-category="landing" data-aos="fade-up" data-aos-delay="2">
+        <div class="project-card__img"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=80&w=600&auto=format&fit=crop" alt="Travel landing page project"></div>
+        <div class="project-card__body">
+          <div class="project-card__tags"><span>HTML</span><span>CSS</span></div>
+          <h3>Wanderly Travel</h3>
+          <p>Single-page travel landing site with scroll animations.</p>
+          <div class="project-card__links"><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a><a href="#"><i class="fa-brands fa-github"></i> Code</a></div>
+        </div>
+      </div>
+      <div class="project-card" data-category="dashboard" data-aos="fade-up">
+        <div class="project-card__img"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=600&auto=format&fit=crop" alt="Admin dashboard UI project"></div>
+        <div class="project-card__body">
+          <div class="project-card__tags"><span>Bootstrap</span><span>Chart.js</span></div>
+          <h3>Admin Dashboard UI</h3>
+          <p>Analytics dashboard layout with sidebar nav and charts.</p>
+          <div class="project-card__links"><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a><a href="#"><i class="fa-brands fa-github"></i> Code</a></div>
+        </div>
+      </div>
+      <div class="project-card" data-category="business" data-aos="fade-up" data-aos-delay="1">
+        <div class="project-card__img"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600&auto=format&fit=crop" alt="Restaurant website project"></div>
+        <div class="project-card__body">
+          <div class="project-card__tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <h3>Basilico Restaurant</h3>
+          <p>Restaurant site with menu filter and online reservation form.</p>
+          <div class="project-card__links"><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a><a href="#"><i class="fa-brands fa-github"></i> Code</a></div>
+        </div>
+      </div>
+      <div class="project-card" data-category="landing" data-aos="fade-up" data-aos-delay="2">
+        <div class="project-card__img"><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=600&auto=format&fit=crop" alt="Real estate landing page project"></div>
+        <div class="project-card__body">
+          <div class="project-card__tags"><span>Bootstrap</span><span>JS</span></div>
+          <h3>Estatein Realty</h3>
+          <p>Property listing landing page with search and filter UI.</p>
+          <div class="project-card__links"><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a><a href="#"><i class="fa-brands fa-github"></i> Code</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section style="background:var(--c-panel);">
+  <div class="container">
+    <div class="section-head center" data-aos="fade-up">
+      <div class="eyebrow" style="justify-content:center;">services/</div>
+      <h2 class="section-title">What I Can Do</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" data-aos="fade-up"><i class="fa-solid fa-code"></i><h3>Frontend Development</h3><p>Clean, semantic HTML/CSS/JS builds from Figma or paper sketches.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="1"><i class="fa-solid fa-mobile-screen"></i><h3>Responsive Design</h3><p>Layouts that work from small phones to 4K monitors.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="2"><i class="fa-solid fa-rocket"></i><h3>Landing Pages</h3><p>Conversion-focused single pages for products and campaigns.</p></div>
+      <div class="service-card" data-aos="fade-up"><i class="fa-solid fa-arrows-rotate"></i><h3>Website Redesign</h3><p>Modernizing outdated sites without losing existing content.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="1"><i class="fa-solid fa-bug"></i><h3>Bug Fixing</h3><p>Tracking down and fixing layout and JS bugs in existing sites.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="2"><i class="fa-solid fa-layer-group"></i><h3>UI Development</h3><p>Reusable component libraries built with Bootstrap 5.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RESUME ===================== -->
+<section id="resume">
+  <div class="container">
+    <div class="resume-top" data-aos="fade-up">
+      <div class="eyebrow" style="justify-content:center;">resume.pdf</div>
+      <h2 class="section-title">Experience &amp; Education</h2>
+      <a href="Imran CV.pdf" download class="btn btn-primary" style="margin-top:10px;">Download Full CV <i class="fa-solid fa-download"></i></a>
+    </div>
+    <div class="resume-grid">
+      <div class="resume-col" data-aos="fade-right">
+        <h3>// Experience</h3>
+        <ul class="timeline">
+          <li><span class="period">2024 — Present</span><h4>Freelance Frontend Developer</h4><p>Building responsive websites for small businesses using HTML, CSS, Bootstrap and JS.</p></li>
+          <li><span class="period">2023 — 2024</span><h4>Web Development Intern</h4><p>Assisted in building and testing landing pages and fixing cross-browser bugs.</p></li>
+        </ul>
+      </div>
+      <div class="resume-col" data-aos="fade-left">
+        <h3>// Education</h3>
+        <ul class="timeline">
+          <li><span class="period">2021 — 2025</span><h4>BS Computer Science</h4><p>Focused on web technologies, data structures and software engineering.</p></li>
+          <li><span class="period">2023</span><h4>Full-Stack Web Dev Bootcamp</h4><p>Intensive certification covering HTML, CSS, JS and Git workflows.</p></li>
+        </ul>
+        <div class="cert-grid">
+          <div class="cert-card"><i class="fa-solid fa-certificate"></i><span>Responsive Web Design</span></div>
+          <div class="cert-card"><i class="fa-solid fa-certificate"></i><span>JavaScript Algorithms</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="testimonials">
+  <div class="container">
+    <div class="section-head center" data-aos="fade-up">
+      <div class="eyebrow" style="justify-content:center;">reviews/</div>
+      <h2 class="section-title">Client Feedback</h2>
+    </div>
+    <div class="testi-slider" data-aos="fade-up">
+      <div class="testi-track">
+        <div class="testi-slide">
+          <img src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?q=80&w=200&auto=format&fit=crop" alt="Client Hamza S.">
+          <div class="stars">★★★★★</div>
+          <p>"Ali rebuilt our landing page in a week and our conversion rate noticeably improved. Communicated clearly the whole way."</p>
+          <h5>Hamza S.</h5><span>Startup Founder</span>
+        </div>
+        <div class="testi-slide">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop" alt="Client Mahnoor A.">
+          <div class="stars">★★★★★</div>
+          <p>"Delivered pixel-perfect from our Figma file, fully responsive, and fixed every bug we flagged same day."</p>
+          <h5>Mahnoor A.</h5><span>Product Designer</span>
+        </div>
+        <div class="testi-slide">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop" alt="Client Fahad N.">
+          <div class="stars">★★★★★</div>
+          <p>"Great to work with — proactive about suggesting improvements instead of just following the brief."</p>
+          <h5>Fahad N.</h5><span>Small Business Owner</span>
+        </div>
+      </div>
+      <div class="testi-dots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BLOG ===================== -->
+<section id="blog" style="background:var(--c-panel);">
+  <div class="container">
+    <div class="section-head center" data-aos="fade-up">
+      <div class="eyebrow" style="justify-content:center;">blog/</div>
+      <h2 class="section-title">Recent Writing</h2>
+      <p class="section-sub">Short, practical notes on frontend fundamentals.</p>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card" data-aos="fade-up">
+        <div class="blog-card__img"><img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?q=80&w=500&auto=format&fit=crop" alt="HTML code on screen"></div>
+        <div class="blog-card__body"><span class="blog-card__tag">HTML</span><h3>5 Semantic HTML Tags You're Not Using</h3><p>A quick look at tags that improve accessibility and SEO with zero extra effort.</p><div class="blog-card__meta"><span>Jun 12, 2026</span><span>4 min read</span></div></div>
+      </div>
+      <div class="blog-card" data-aos="fade-up" data-aos-delay="1">
+        <div class="blog-card__img"><img src="https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?q=80&w=500&auto=format&fit=crop" alt="CSS code on screen"></div>
+        <div class="blog-card__body"><span class="blog-card__tag">CSS</span><h3>Flexbox vs Grid: When To Use Which</h3><p>A practical decision guide instead of another feature list.</p><div class="blog-card__meta"><span>May 28, 2026</span><span>6 min read</span></div></div>
+      </div>
+      <div class="blog-card" data-aos="fade-up" data-aos-delay="2">
+        <div class="blog-card__img"><img src="https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?q=80&w=500&auto=format&fit=crop" alt="JavaScript code on screen"></div>
+        <div class="blog-card__body"><span class="blog-card__tag">JavaScript</span><h3>Debouncing Explained With A Search Box</h3><p>Why your live search feels laggy, and the 10-line fix.</p><div class="blog-card__meta"><span>May 10, 2026</span><span>5 min read</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact">
+  <div class="container contact-grid">
+    <div data-aos="fade-right">
+      <div class="eyebrow">contact.js</div>
+      <h2 class="section-title">Let's Work Together</h2>
+      <p class="section-sub">Have a project in mind? Send a message and I'll get back within a day.</p>
+      <div class="contact-info__item"><i class="fa-solid fa-location-dot"></i><div><h5>Address</h5><p>Dera Ismail Khan, Pakistan</p></div></div>
+      <div class="contact-info__item"><i class="fa-solid fa-phone"></i><div><h5>Phone</h5><p>+92 3491920177</p></div></div>
+      <div class="contact-info__item"><i class="fa-solid fa-envelope"></i><div><h5>Email</h5><p>muhammadimran@gmail.com</p></div></div>
+      <div class="map-frame"><iframe src="https://www.google.com/maps?q=Dera+Ismail+Khan,+Pakistan&output=embed" loading="lazy" title="Location map"></iframe></div>
+    </div>
+    <form id="contactForm" data-aos="fade-left">
+      <div class="form-row">
+        <div class="field-group"><input type="text" name="name" placeholder="Full name"><span class="field-error">Please enter your full name.</span></div>
+        <div class="field-group"><input type="email" name="email" placeholder="Email address"><span class="field-error">Please enter a valid email address.</span></div>
+      </div>
+      <div class="field-group"><input type="text" name="subject" placeholder="Subject"><span class="field-error">Please enter a subject.</span></div>
+      <div class="field-group"><textarea name="message" placeholder="Tell me about your project"></textarea><span class="field-error">Message should be at least 10 characters.</span></div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Message</button>
+      <div class="form-success" id="formSuccess"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="#home" class="logo">&lt;<span class="br">Ali</span><span class="dot">.</span>dev/&gt;</a>
+      <p style="margin-top:16px;">Frontend developer building fast, responsive, well-crafted websites.</p>
+      <div class="footer-social">
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+    <div><h5>Quick Links</h5><ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#portfolio">Projects</a></li><li><a href="#resume">Resume</a></li></ul></div>
+    <div><h5>More</h5><ul><li><a href="#blog">Blog</a></li><li><a href="#contact">Contact</a></li><li><a href="404.html">404 Page</a></li></ul></div>
+    <div>
+      <h5>Newsletter</h5>
+      <p>Occasional notes on frontend dev — no spam.</p>
+      <form class="newsletter-form"><input type="email" placeholder="Your email address" required><button type="submit"><i class="fa-solid fa-paper-plane"></i></button></form>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Imran Chaudhry. All rights reserved.</span>
+    <span>Built with HTML, CSS &amp; JavaScript.</span>
+  </div>
+</footer>
+
+<div class="float-btns">
+  <button class="fab fab-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+  const loader = document.querySelector('.loader');
+  window.addEventListener('load', () => setTimeout(() => loader.classList.add('hide'), 400));
+
+  const navbar = document.querySelector('.navbar');
+  const toTop = document.querySelector('.fab-top');
+  const barFill = document.querySelector('.load-bar__fill');
+
+  const onScroll = () => {
+    const y = window.scrollY;
+    navbar.classList.toggle('scrolled', y > 40);
+    toTop.classList.toggle('show', y > 500);
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    barFill.style.width = (docHeight > 0 ? (y / docHeight) * 100 : 0) + '%';
+  };
+  document.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  const hamburger = document.querySelector('.hamburger');
+  const drawer = document.querySelector('.mobile-drawer');
+  const overlay = document.querySelector('.drawer-overlay');
+  const drawerClose = document.querySelector('.drawer-close');
+  const openDrawer = () => { drawer.classList.add('open'); overlay.classList.add('open'); };
+  const closeDrawer = () => { drawer.classList.remove('open'); overlay.classList.remove('open'); };
+  hamburger.addEventListener('click', openDrawer);
+  drawerClose.addEventListener('click', closeDrawer);
+  overlay.addEventListener('click', closeDrawer);
+  drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', closeDrawer));
+
+  const modeToggle = document.querySelector('.mode-toggle');
+  modeToggle.addEventListener('click', () => document.body.classList.toggle('light-mode'));
+
+  const revealEls = document.querySelectorAll('[data-aos]');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('aos-in'); io.unobserve(entry.target); }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+
+  const skillIO = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const fill = entry.target.querySelector('.skill-bar__fill');
+      if (fill) fill.style.width = fill.dataset.level + '%';
+      skillIO.unobserve(entry.target);
+    });
+  }, { threshold: 0.4 });
+  document.querySelectorAll('.skill-bar').forEach(el => skillIO.observe(el));
+
+});
+
+
+document.addEventListener('DOMContentLoaded', () => {
+  const el = document.querySelector('#typedText');
+  if (!el) return;
+
+  const roles = ['Frontend Developer', 'Bootstrap 5 Specialist', 'JavaScript Enthusiast', 'UI Developer'];
+  let roleIndex = 0, charIndex = 0, deleting = false;
+
+  function tick() {
+    const current = roles[roleIndex];
+    if (!deleting) {
+      charIndex++;
+      el.textContent = current.slice(0, charIndex);
+      if (charIndex === current.length) { deleting = true; setTimeout(tick, 1600); return; }
+    } else {
+      charIndex--;
+      el.textContent = current.slice(0, charIndex);
+      if (charIndex === 0) { deleting = false; roleIndex = (roleIndex + 1) % roles.length; }
+    }
+    setTimeout(tick, deleting ? 40 : 80);
+  }
+  tick();
+});
+
+
+document.addEventListener('DOMContentLoaded', () => {
+
+  /* ---------- PROJECT FILTER ---------- */
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      projectCards.forEach(card => {
+        const match = filter === 'all' || card.dataset.category === filter;
+        card.style.display = match ? '' : 'none';
+      });
+    });
+  });
+
+  /* ---------- TESTIMONIAL SLIDER ---------- */
+  const track = document.querySelector('.testi-track');
+  const dotsWrap = document.querySelector('.testi-dots');
+  if (track) {
+    const slides = track.children.length;
+    let current = 0;
+    for (let i = 0; i < slides; i++) {
+      const dot = document.createElement('button');
+      if (i === 0) dot.classList.add('active');
+      dot.addEventListener('click', () => goTo(i));
+      dotsWrap.appendChild(dot);
+    }
+    function goTo(i) {
+      current = i;
+      track.style.transform = `translateX(-${i * 100}%)`;
+      dotsWrap.querySelectorAll('button').forEach((d, idx) => d.classList.toggle('active', idx === i));
+    }
+    let autoplay = setInterval(() => goTo((current + 1) % slides), 5000);
+    track.closest('.testi-slider').addEventListener('mouseenter', () => clearInterval(autoplay));
+    track.closest('.testi-slider').addEventListener('mouseleave', () => {
+      autoplay = setInterval(() => goTo((current + 1) % slides), 5000);
+    });
+  }
+
+});
+
+
+document.addEventListener('DOMContentLoaded', () => {
+  const form = document.querySelector('#contactForm');
+  if (!form) return;
+  const successBox = document.querySelector('#formSuccess');
+
+  const validators = {
+    name: v => v.trim().length >= 2 || 'Please enter your full name.',
+    email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) || 'Please enter a valid email address.',
+    subject: v => v.trim().length >= 3 || 'Please enter a subject.',
+    message: v => v.trim().length >= 10 || 'Message should be at least 10 characters.',
+  };
+
+  function validateField(field) {
+    const rule = validators[field.name];
+    if (!rule) return true;
+    const result = rule(field.value);
+    const group = field.closest('.field-group');
+    const errorEl = group.querySelector('.field-error');
+    if (result === true) { group.classList.remove('invalid'); return true; }
+    group.classList.add('invalid');
+    if (errorEl) errorEl.textContent = result;
+    return false;
+  }
+
+  form.querySelectorAll('input, textarea').forEach(field => {
+    field.addEventListener('blur', () => validateField(field));
+    field.addEventListener('input', () => {
+      if (field.closest('.field-group').classList.contains('invalid')) validateField(field);
+    });
+  });
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    let valid = true;
+    form.querySelectorAll('input, textarea').forEach(field => { if (!validateField(field)) valid = false; });
+    if (valid) {
+      successBox.classList.add('show');
+      successBox.textContent = "Thanks — your message has been sent. I'll reply within 24 hours.";
+      form.reset();
+      setTimeout(() => successBox.classList.remove('show'), 6000);
+    } else {
+      successBox.classList.remove('show');
+    }
+  });
+
+  const newsletter = document.querySelector('.newsletter-form');
+  if (newsletter) {
+    newsletter.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = newsletter.querySelector('input');
+      if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value)) {
+        input.value = ''; input.placeholder = 'Subscribed! ✓';
+        setTimeout(() => input.placeholder = 'Your email address', 3000);
+      } else {
+        input.style.borderColor = '#f87171';
+      }
+    });
+  }
+});
+
+</script>
+</body>
+</html>
